@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Adam GAMES</title>
-<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&family=VT323&family=Baloo+2:wght@500;800&family=Pacifico&family=Press+Start+2P&family=Space+Grotesk:wght@400;700&family=Bangers&family=Comic+Neue:wght@700&family=Cinzel:wght@500;800&family=Lora:wght@400;700&family=Orbitron:wght@500;800&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Outfit:wght@400;600;800&family=VT323&family=Baloo+2:wght@500;800&family=Pacifico&family=Press+Start+2P&family=Space+Grotesk:wght@400;700&family=Bangers&family=Comic+Neue:wght@700&family=Cinzel:wght@500;800&family=Lora:wght@400;700&family=Orbitron:wght@500;800&family=Rajdhani:wght@500;700&family=Poppins:wght@600;800&family=Quicksand:wght@500;700&family=Righteous&family=Playfair+Display:wght@700;900&family=Share+Tech+Mono&family=Teko:wght@500;700&family=Inter:wght@500;800&family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{--fb:'Outfit',system-ui,sans-serif;--fh:'Bungee','Impact',sans-serif;--r:20px;--r2:14px;--r3:10px;--rp:999px;--bw:1px;--bg:#f3f1ff;--surface:#fff;--ink:#1b1740;--muted:#6b6896;--accent:#7c5cff;--accent2:#00c896;--line:#e2defa;--glow:0 8px 24px rgba(124,92,255,.35);color-scheme:light;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -121,13 +121,54 @@ input[type=range]{accent-color:var(--accent)}textarea.inp{resize:vertical}
  :root[data-skin="pixel"] #app{grid-template-columns:1fr 210px}:root[data-skin="pixel"] aside{order:2}
  :root[data-skin="cyber"] #app{grid-template-columns:76px 1fr}:root[data-skin="cyber"] .nb span{display:none}:root[data-skin="cyber"] .nb{justify-content:center;padding:14px 0}
 }
+
+:root:root[data-skin="sunset"]{--bg:#2a0f2e;--surface:#3d1a3f;--ink:#fff1e6;--muted:#f5b8a0;--accent:#ff7a45;--accent2:#ffd166;--line:#6a2d5c;--fb:'Poppins',sans-serif;--fh:'Poppins',sans-serif;--r:26px;--r2:18px;--r3:12px;--glow:0 8px 30px rgba(255,122,69,.4);color-scheme:dark}
+[data-skin="sunset"] body{background:linear-gradient(180deg,#2a0f2e 0%,#7b2d5b 45%,#ff7a45 100%);background-attachment:fixed}
+[data-skin="sunset"] :is(h1,h2){font-weight:800}[data-skin="sunset"] .btn{background:linear-gradient(135deg,#ff7a45,#ff3d81)}
+:root:root[data-skin="ocean"]{--bg:#03233a;--surface:#073b5c;--ink:#e3f6ff;--muted:#8fc8e6;--accent:#35d0ff;--accent2:#7cffcb;--line:#0f5d8c;--fb:'Quicksand',sans-serif;--fh:'Quicksand',sans-serif;--r:24px;--r2:16px;--r3:10px;--glow:0 8px 28px rgba(53,208,255,.3);color-scheme:dark}
+[data-skin="ocean"] body{background:radial-gradient(circle at 20% 10%,#0b5f8f66,transparent 40%),radial-gradient(circle at 80% 70%,#35d0ff22,transparent 45%),#03233a;background-attachment:fixed}
+[data-skin="ocean"] :is(h1,h2,.logo){font-weight:700}
+:root:root[data-skin="forest"]{--bg:#16231a;--surface:#1f3325;--ink:#eaf5df;--muted:#9bbf9b;--accent:#8fd14f;--accent2:#f2c14e;--line:#355a3d;--fb:'Fredoka',sans-serif;--fh:'Fredoka',sans-serif;--r:30px;--r2:20px;--r3:14px;--glow:0 6px 0 #0d1a11;color-scheme:dark}
+[data-skin="forest"] body{background-image:radial-gradient(#ffffff0a 2px,transparent 3px);background-size:30px 30px}
+[data-skin="forest"] .btn{background:var(--accent);color:#12220f;box-shadow:0 5px 0 #5b8c2c}
+:root:root[data-skin="vapor"]{--bg:#1a0b2e;--surface:#2b1250;--ink:#ffe9ff;--muted:#d29bff;--accent:#ff71ce;--accent2:#01cdfe;--line:#7a3fb0;--fb:'Righteous',sans-serif;--fh:'Righteous',sans-serif;--r:6px;--r2:4px;--r3:2px;--glow:0 0 22px rgba(255,113,206,.55);color-scheme:dark}
+[data-skin="vapor"] body{background:linear-gradient(180deg,#1a0b2e 0%,#3b1070 60%,#ff71ce55 100%);background-attachment:fixed}
+[data-skin="vapor"] :is(h1,h2,.logo){text-shadow:3px 3px 0 #01cdfe}[data-skin="vapor"] .btn{background:linear-gradient(135deg,#ff71ce,#b967ff);box-shadow:0 0 18px #ff71ce88}
+:root:root[data-skin="paper"]{--bg:#f1ead8;--surface:#fbf7ea;--ink:#1b1b1b;--muted:#5d574a;--accent:#9b1c1c;--accent2:#1b1b1b;--line:#1b1b1b;--fb:'Lora',serif;--fh:'Playfair Display',serif;--r:0px;--r2:0px;--r3:0px;--rp:0px;--bw:2px;--glow:none;color-scheme:light}
+[data-skin="paper"] .btn{background:#1b1b1b;color:#fbf7ea;box-shadow:none}[data-skin="paper"] :is(h1,h2,.logo){font-weight:900;text-transform:uppercase;letter-spacing:.02em}[data-skin="paper"] header{border-bottom:5px double #1b1b1b}
+[data-skin="paper"] .grid{grid-template-columns:1fr}[data-skin="paper"] .card{flex-direction:row;align-items:center}[data-skin="paper"] .card .art{width:90px;height:auto;min-height:90px;font-size:2.2rem;filter:grayscale(1)}
+:root:root[data-skin="blueprint"]{--bg:#0b3d91;--surface:#0f4aa8;--ink:#ffffff;--muted:#bcd4ff;--accent:#ffd400;--accent2:#7ee7ff;--line:#8fb4ff;--fb:'Share Tech Mono',monospace;--fh:'Share Tech Mono',monospace;--r:0px;--r2:0px;--r3:0px;--rp:0px;--glow:none;color-scheme:dark}
+[data-skin="blueprint"] body{background-image:linear-gradient(#ffffff22 1px,transparent 1px),linear-gradient(90deg,#ffffff22 1px,transparent 1px);background-size:28px 28px}
+[data-skin="blueprint"] .btn{background:transparent;border:2px solid var(--accent);color:var(--accent);box-shadow:none}[data-skin="blueprint"] .card{border-style:dashed}
+:root:root[data-skin="lava"]{--bg:#0e0504;--surface:#1c0a07;--ink:#ffe8d9;--muted:#d89a80;--accent:#ff5a1f;--accent2:#ffc300;--line:#5c1d10;--fb:'Teko',sans-serif;--fh:'Teko',sans-serif;--r:10px;--r2:8px;--r3:5px;--glow:0 0 24px rgba(255,90,31,.5);color-scheme:dark;font-size:19px}
+[data-skin="lava"] body{background:radial-gradient(ellipse at 50% 120%,#ff5a1f55,transparent 55%),#0e0504;background-attachment:fixed}
+[data-skin="lava"] .btn{background:linear-gradient(135deg,#ff5a1f,#ffc300);color:#2a0c00}[data-skin="lava"] :is(h1,h2,.logo){text-transform:uppercase;letter-spacing:.05em}
+:root:root[data-skin="midnight"]{--bg:#0a0b10;--surface:#12141c;--ink:#e8eaf2;--muted:#8a90a6;--accent:#7c8cff;--accent2:#5eead4;--line:#222637;--fb:'Inter',sans-serif;--fh:'Inter',sans-serif;--r:14px;--r2:10px;--r3:8px;--glow:none;color-scheme:dark}
+[data-skin="midnight"] :is(h1,h2,.logo){font-weight:800;letter-spacing:-.02em}[data-skin="midnight"] .btn{box-shadow:none}
+:root:root[data-skin="toybox"]{--bg:#fff7e0;--surface:#fff;--ink:#2b2b6b;--muted:#6b6bb0;--accent:#ff4d4d;--accent2:#2d9cff;--line:#2b2b6b;--fb:'Fredoka',sans-serif;--fh:'Fredoka',sans-serif;--r:28px;--r2:20px;--r3:14px;--bw:3px;--glow:0 6px 0 #2b2b6b;color-scheme:light}
+[data-skin="toybox"] .btn{border:3px solid #2b2b6b;box-shadow:0 5px 0 #2b2b6b}[data-skin="toybox"] :is(h1,h2,.logo){font-weight:700}
+[data-skin="toybox"] .card:nth-child(4n+1){background:#ffe3e3}[data-skin="toybox"] .card:nth-child(4n+2){background:#e3f1ff}[data-skin="toybox"] .card:nth-child(4n+3){background:#e6ffe3}[data-skin="toybox"] .card:nth-child(4n){background:#fff3c9}
+:root:root[data-skin="ice"]{--bg:#e8f7ff;--surface:rgba(255,255,255,.7);--ink:#0e3a52;--muted:#4f7f99;--accent:#1fa8e0;--accent2:#7fe3ff;--line:#b6e2f5;--fb:'Quicksand',sans-serif;--fh:'Quicksand',sans-serif;--r:26px;--r2:18px;--r3:12px;--glow:0 10px 30px rgba(31,168,224,.25);color-scheme:light}
+[data-skin="ice"] body{background:linear-gradient(160deg,#e8f7ff,#cdeeff 50%,#f4fcff);background-attachment:fixed}
+[data-skin="ice"] :is(.card,.panel,.arena,.stat,#shopv,#setv,#profv,aside,.hero2){backdrop-filter:blur(12px)}[data-skin="ice"] :is(h1,h2,.logo){font-weight:700}
+@media(min-width:821px){
+ :root:is([data-skin="ocean"],[data-skin="paper"],[data-skin="blueprint"]) #app{grid-template-columns:1fr}
+ :root:is([data-skin="ocean"],[data-skin="paper"],[data-skin="blueprint"]) aside{position:sticky;top:calc(56px + env(safe-area-inset-top,0px));flex-direction:row;justify-content:center;padding:8px;z-index:11;background:var(--bg)}
+ :root:is([data-skin="ocean"],[data-skin="paper"],[data-skin="blueprint"],[data-skin="vapor"]) .nb{width:auto}
+ :root[data-skin="vapor"] #app{grid-template-columns:1fr}
+ :root[data-skin="vapor"] aside{position:fixed;left:50%;bottom:16px;top:auto;transform:translateX(-50%);flex-direction:row;background:var(--surface);border:var(--bw) solid var(--line);border-radius:999px;padding:8px 12px;box-shadow:var(--glow);z-index:20}
+ :root[data-skin="vapor"] main{padding-bottom:110px}
+ :root[data-skin="midnight"] #app{grid-template-columns:76px 1fr}:root[data-skin="midnight"] .nb span{display:none}:root[data-skin="midnight"] .nb{justify-content:center;padding:14px 0}
+}
+.view{animation:fin .25s ease}@keyframes fin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.logc{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--r);padding:14px 18px;margin-bottom:14px}.logc h3{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.logc ul{margin:8px 0 0 18px;padding:0}.logc li{margin:4px 0}
 @media(max-width:820px){
  #app{grid-template-columns:1fr}
  aside{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:20;flex-direction:row;gap:2px;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));background:var(--surface);border-top:var(--bw) solid var(--line)}
  .nb{flex-direction:column;gap:0;padding:6px 2px;font-size:.72rem;text-align:center;justify-content:center}
  main{padding-bottom:110px}.hero2{grid-template-columns:1fr;padding:18px}.stats{grid-template-columns:1fr 1fr 1fr}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
@@ -147,7 +188,7 @@ input[type=range]{accent-color:var(--accent)}textarea.inp{resize:vertical}
         <span class="eyebrow" id="eb">Free online arcade</span>
         <h1 id="h1">Play. Earn. <em>Level up.</em></h1>
         <p>Adam GAMES has arcade classics and brain teasers. Earn coins from every game, unlock premium games and beat your best scores.</p>
-        <p><button class="btn" data-go="games" type="button">Browse games</button> <button class="btn alt" id="daily" type="button">🎁 Daily bonus</button> <button class="btn alt" id="rand" type="button">🎲 Random game</button></p>
+        <p><button class="btn" data-go="games" type="button">Browse games</button> <button class="btn alt" id="daily" type="button">🎁 Daily bonus</button> <button class="btn alt" id="rand" type="button">🎲 Random game</button> <button class="btn alt" id="inv" type="button">📣 Invite friends</button></p>
       </div>
       <div class="arena" aria-label="Star Catcher mini game">
         <div class="bar"><span>Score: <b id="score">0</b></span><span>Best: <b id="best">0</b></span><span>Time: <b id="time">20</b>s</span></div>
@@ -155,6 +196,7 @@ input[type=range]{accent-color:var(--accent)}textarea.inp{resize:vertical}
         <p style="text-align:center;margin:12px 0 0"><button class="btn" id="start" type="button">Start Star Catcher</button></p>
       </div>
     </div>
+    <p class="note" id="newb" hidden>🆕 <b>Update 4.1</b> is live! <button class="chip" data-go="log" type="button">See what's new</button></p>
     <p class="note" id="banner" hidden></p>
     <div class="panel" id="evt" style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px"></div>
     <p class="note" id="gotd"></p>
@@ -172,8 +214,9 @@ input[type=range]{accent-color:var(--accent)}textarea.inp{resize:vertical}
   </section>
   <section class="view" id="v-shop" hidden><h2>Coin Shop</h2><p class="sub">Spend your coins on looks and badges.</p><div id="shopv"></div></section>
   <section class="view" id="v-profile" hidden><h2>Profile</h2><p class="sub">Your level, stats and achievements.</p><div id="profv"></div></section>
+  <section class="view" id="v-log" hidden><h2>Update log</h2><p class="sub">Everything we added so far, newest first.</p><div id="logv"></div><p><button class="btn alt" data-go="home" type="button">← Back</button></p></section>
   <section class="view" id="v-me" hidden><h2>Settings</h2><p class="sub">Your profile and preferences.</p><div id="setv"></div></section>
-  <footer>© 2026 Adam GAMES · Virtual coins only, no real money.<span id="contact"></span></footer>
+  <footer>© 2026 Adam GAMES · Virtual coins only, no real money.<span id="contact"></span><br><button class="linkb" data-go="log" type="button">v4.1 · Update log</button></footer>
 </main>
 </div>
 <div id="modal" hidden><div class="box"><div class="top"><h2 id="mt"></h2><select id="df" aria-label="Difficulty"><option value="0.8">Easy</option><option value="1" selected>Normal</option><option value="1.3">Hard</option></select><button id="mc" type="button" aria-label="Close">✕</button></div><div id="gbody"></div></div></div>
@@ -239,6 +282,16 @@ const games=[
  {g:20,n:"Pac Chase",c:"Action",i:"😮",d:"Eat every pellet and dodge the ghosts.",b:"#e6f7c8"},
  {n:"Reflex Duel",c:"Brain",i:"🤠",d:"Draw first! Fastest finger wins the duel.",b:"#ffe9b8"},
  {n:"Number Sort",c:"Brain",i:"🔟",d:"Tap the numbers from 1 to 25 in order.",b:"#dfe0ff"},
+ {p:120,n:"Reversi",c:"Classic",i:"⚫",d:"Out-flip the CPU in the classic board game.",b:"#d4f3ee"},
+ {n:"Matchsticks",c:"Brain",i:"🥢",d:"Take the last stick and beat the CPU.",b:"#ffe9b8"},
+ {n:"Memory Path",c:"Brain",i:"🔦",d:"Repeat the glowing path on the grid.",b:"#dfe0ff"},
+ {p:90,n:"Typing Rain",c:"Brain",i:"🌧️",d:"Type the falling words before they land.",b:"#d4f3ee"},
+ {n:"Copter Flight",c:"Action",i:"🚁",d:"Hold to fly and dodge the walls.",b:"#e6f7c8"},
+ {g:20,n:"Lane Runner",c:"Action",i:"🏃",d:"Switch lanes, jump hurdles, grab coins.",b:"#ffd6dc"},
+ {n:"Counting Stars",c:"Brain",i:"🌟",d:"Count fast before they disappear.",b:"#ffe9b8"},
+ {n:"Dice Poker",c:"Classic",i:"🎲",d:"Hold, reroll and build the best hand.",b:"#dfe0ff"},
+ {n:"Sequence Fill",c:"Brain",i:"➗",d:"Find the number that comes next.",b:"#e6f7c8"},
+ {n:"Emoji Speller",c:"Brain",i:"🔤",d:"Type the name of the emoji. Fast!",b:"#ffd6dc"},
  {n:"Pong",c:"Classic",i:"🏓",d:"The original arcade duel against the CPU.",b:"#ffd6dc"},
  {n:"Connect Four",c:"Classic",i:"🔴",d:"Drop discs and connect four before the CPU does.",b:"#ffe9b8"},
 ];
@@ -246,7 +299,7 @@ const cats=["All","♥ Favorites",...new Set(games.map(g=>g.c))];
 let cur="All",q="",sortv="",favs=[];try{favs=JSON.parse(localStorage.getItem("ag-fav"))||[]}catch(e){}
 const $=id=>document.getElementById(id);
 function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),1800)}
-const NEW=["Color Flood","Tower of Hanoi","Battleship","Rhythm Tap","Lunar Lander","Golf Putt","Cannon Shot","Trivia Time","Flag Quiz","Keepy Uppy","Timing Ring","Piano Tiles","Aim Trainer","Asteroid Defense","Treasure Hunt","Pac Chase","Reflex Duel","Number Sort"];
+const NEW=["Reversi","Matchsticks","Memory Path","Typing Rain","Copter Flight","Lane Runner","Counting Stars","Dice Poker","Sequence Fill","Emoji Speller"];
 function gotd(){const o=stL().gotd;if(o&&games.some(g=>g.n==o))return o;const f=games.filter(g=>!g.p&&!g.g);return f[Math.floor(Date.now()/864e5)%f.length].n}
 function stL(){try{return JSON.parse(localStorage.getItem("ag-s"))||{}}catch(e){return{}}}
 function recL(){try{return(JSON.parse(localStorage.getItem("ag-s"))||{}).recent||[]}catch(e){return[]}}
@@ -254,7 +307,7 @@ function hh(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul
 function isAdmin(){try{const n=((JSON.parse(localStorage.getItem('ag-s'))||{}).name||'').trim().toLowerCase();return n.length==9&&hh(n)=='ew8tde'}catch(e){return false}}
 function ownedL(){try{return(JSON.parse(localStorage.getItem("ag-s"))||{}).own||[]}catch(e){return[]}}
 function isOwned(n){const g=games.find(x=>x.n==n);return !g||(!g.p&&!g.g)||ownedL().includes("g:"+n)}
-const cardH=(g,fav)=>{const lk=!isOwned(g.n);return `<article class="card"><div class="art" style="background:${g.b}">${lk?"🔒":g.i}</div><div class="body"><span class="tag">${lk?"Premium":g.c}${NEW.includes(g.n)?" · 🆕":""}</span><h3>${g.n}</h3><p>${g.d}</p><div style="display:flex;gap:6px;margin-top:8px"><button class="play" style="flex:1" type="button" ${lk?`data-u="${g.n}"`:`data-n="${g.n}"`}>${lk?"🔒 Unlock · "+(g.g?g.g+" 💎":g.p+" 💰"):"Play now"}</button>${fav?`<button class="fav" type="button" data-f="${g.n}" aria-label="Favorite">${favs.includes(g.n)?"♥":"♡"}</button>`:""}</div></div></article>`};
+const cardH=(g,fav)=>{const lk=!isOwned(g.n);return `<article class="card"><div class="art" style="background:${g.b}">${lk?"🔒":g.i}</div><div class="body"><span class="tag">${lk?"Premium":g.c}${NEW.includes(g.n)?" · 🆕":""}</span><h3>${g.n}</h3><p>${g.d}</p>${bestOf(g.n)}<div style="display:flex;gap:6px;margin-top:8px"><button class="play" style="flex:1" type="button" ${lk?`data-u="${g.n}"`:`data-n="${g.n}"`}>${lk?"🔒 Unlock · "+(g.g?g.g+" 💎":g.p+" 💰"):"Play now"}</button>${fav?`<button class="fav" type="button" data-f="${g.n}" aria-label="Favorite">${favs.includes(g.n)?"♥":"♡"}</button>`:""}</div></div></article>`};
 function render(){
   const bn=stL().banner;$("banner").hidden=!bn;$("banner").textContent=bn||"";
   $("filters").innerHTML=cats.map(c=>`<button class="chip" type="button" aria-pressed="${c===cur}" data-c="${c}">${c}</button>`).join("");
@@ -301,7 +354,7 @@ function on(t,ev,f){t.addEventListener(ev,f);cleanups.push(()=>t.removeEventList
 function raf(f){let id,l=performance.now(),run=true;const s=n=>{if(!run)return;f(Math.min((n-l)/16.7,3)*dif);l=n;id=requestAnimationFrame(s)};id=requestAnimationFrame(s);cleanups.push(()=>{run=false;cancelAnimationFrame(id)});return()=>{run=false}}
 function cv(r){const c=document.createElement('canvas');c.width=360;c.height=300;c.style.cssText='width:100%;background:var(--bg);border-radius:12px;touch-action:none;display:block';r.append(c);return c}
 function info(r,t=''){const d=document.createElement('div');d.className='st';d.textContent=t;r.append(d);return d}
-function over(t,sc=0,win=null){const d=document.createElement('div');d.className='over';const g=Math.min(100,Math.round(sc/10*dif))*(curName==gotd()?2:1)*(Date.now()<(ST().boost||0)?2:1),p=document.createElement('p');let bs=0;const k='ag-b-'+curName;try{bs=+localStorage.getItem(k)||0;if(sc>bs){bs=sc;localStorage.setItem(k,bs)}}catch(e){}
+function over(t,sc=0,win=null){const d=document.createElement('div');d.className='over';const g=Math.min(100,Math.round(sc/10*dif))*(curName==gotd()?2:1)*(Date.now()<(ST().boost||0)?2:1),p=document.createElement('p');let bs=0;const k='ag-b-'+curName;try{bs=+localStorage.getItem(k)||0;if(sc>bs){if(bs>0)setTimeout(()=>{confetti();toast('🏅 New record!')},300);bs=sc;localStorage.setItem(k,bs)}}catch(e){}
 p.textContent=t+(g>0?'  +'+g+' 💰':'')+(sc>0?'  ·  Best: '+Math.round(bs):'');if(g>0)addW(g);bump(sc);snd(win||(g>0?'win':'lose'));if(g>0&&Math.random()<.06){addG(1);toast('💎 Gem drop! +1')}const b=document.createElement('button');b.className='btn';b.type='button';b.textContent='Play again';b.onclick=()=>play(curFn);d.append(p,b);body.append(d)}
 function stopAll(){cleanups.forEach(f=>f());cleanups=[]}
 function play(fn){stopAll();body.innerHTML='';curFn=fn;on(document,'keydown',e=>{if(e.target.tagName!='INPUT'&&(e.key.startsWith('Arrow')||e.key==' '))e.preventDefault()});fn(body)}
@@ -512,7 +565,7 @@ st.textContent='Score: '+sc+' · ⏱️ '+Math.ceil(tl)+'s';if(tl<=0){clearInter
 // 15. Simon Says
 function simon(r){const st=info(r),g=document.createElement('div');g.style.cssText='display:grid;grid-template-columns:1fr 1fr;gap:10px';r.append(g);
 const C=['#ff5d73','#3ddbd9','#ffc93c','#8e6bff'];let seq=[],i=0,lk=true,tm=[];cleanups.push(()=>tm.forEach(clearTimeout));
-const fl=(k,ms)=>{B[k].style.opacity=1;tm.push(setTimeout(()=>B[k].style.opacity=.45,ms))};
+const fl=(k,ms)=>{B[k].style.opacity=1;tone([330,392,262,523][k],ms/1000,'sine',(ST().vol??70)/100*.18);tm.push(setTimeout(()=>B[k].style.opacity=.45,ms))};
 const B=C.map((c,k)=>{const b=document.createElement('button');b.type='button';b.style.cssText='height:90px;border-radius:16px;border:0;opacity:.45;background:'+c;
 b.onclick=()=>{if(lk)return;fl(k,200);if(k!=seq[i]){lk=true;return over('Wrong! You reached round '+seq.length,(seq.length-1)*15)}if(++i==seq.length){lk=true;tm.push(setTimeout(nx,700))}};g.append(b);return b});
 function nx(){seq.push(Math.random()*4|0);i=0;st.textContent='Round '+seq.length+' · watch…';const sp=600/dif;seq.forEach((k,n)=>tm.push(setTimeout(()=>fl(k,350),n*sp+300)));tm.push(setTimeout(()=>{lk=false;st.textContent='Round '+seq.length+' · your turn!'},seq.length*sp+300))}
@@ -801,7 +854,7 @@ t++;hist.innerHTML+=cur.map(k=>C[k]).join(' ')+'  '+'⚫'.repeat(exact)+'⚪'.re
 if(exact==4){sub.remove();pal.remove();over('Code cracked in '+t+' tries! 🎉',(9-t)*35)}else if(t>=8){sub.remove();pal.remove();over('The code was '+code.map(k=>C[k]).join(' '),0)}else st.textContent='Try '+(t+1)+' of 8 · ⚫ right spot, ⚪ wrong spot'}}
 
 function mcq(r,items){const st=info(r),q=document.createElement('h3'),box=document.createElement('div');q.style.cssText='margin:10px 0;font-size:1.2rem;text-align:center';box.style.cssText='display:grid;gap:8px';r.append(q,box);let i=0,sc=0,sk=0;
-const nx=()=>{if(i==items.length){q.remove();box.remove();return over('Quiz complete! Score: '+sc,sc)}const[t,a,w]=items[i];q.textContent=(i+1)+'/'+items.length+'   '+t;box.innerHTML='';
+const nx=()=>{if(i>=items.length){if(q.isConnected){q.remove();box.remove();over('Quiz complete! Score: '+sc,sc)}return}const[t,a,w]=items[i];q.textContent=(i+1)+'/'+items.length+'   '+t;box.innerHTML='';
 [a,...w].sort(()=>Math.random()-.5).forEach(o=>{const b=document.createElement('button');b.type='button';b.className='chip';b.style.padding='10px';b.textContent=o;
 b.onclick=()=>{if(o==a){sk++;sc+=10+sk*2;toast('Correct! ✅');snd('coin')}else{sk=0;toast('It was '+a)}i++;st.textContent='Score '+sc+' · Streak '+sk;nx()};box.append(b)})};st.textContent='Score 0';nx()}
 
@@ -953,7 +1006,83 @@ const stop=raf(d=>{f+=d;if(f>12){f=0;const q=Math.random();it.push({x:20+Math.ra
 const left=Math.max(0,22-(Date.now()-tm)/1000);x.clearRect(0,0,360,300);x.font='32px serif';it.forEach(k=>x.fillText(k.t,k.x-16,k.y+10));st.textContent='⚡ GOLDEN RUSH · ⏱️ '+Math.ceil(left)+'s · 🪙 '+co+' · 💎 '+gm;
 if(left<=0){stop();addW(co);if(gm)addG(gm);over('Golden Rush complete! +'+co+' 💰 +'+gm+' 💎',0,'win')}})}
 
-const G={'Space Raiders':space,'Brain Flip':brain,'Turbo Rush':turbo,'Castle Defense':castle,'Word Quest':word,'Ninja Jump':ninja,'Snake Quest':snake,'Brick Smash':bricks,'2048':g2048,'Sky Hopper':hop,'Tic Tac Toe':ttt,'Whack-a-Mole':mole,'Simon Says':simon,'Minesweeper':mines,'Reaction Test':react,'Math Rush':mathr,'Pong':pong,'Connect Four':c4,'Stack Tower':stack,'Fruit Catcher':fruit,'Hangman':hang,'Lights Out':lights,'Typing Speed':typing,'Tetris Blocks':tetris,'Rock Paper Scissors':rps,'Number Guess':guess,'Cookie Clicker':clicker,'Maze Runner':maze,'Slide Puzzle':slide,'Bubble Pop':bubbles,'Word Guess':wordle,'Odd One Out':odd,'Shade Spotter':shade,'Tap Speed':tapspd,'Memory Numbers':memnum,'Archery':archery,'Space Invaders':invaders,'Frog Crossing':frog,'Sky Climber':climber,'Mini Sudoku':sudoku,'Candy Swap':match3,'Mastermind':mastermind,'Color Flood':flood,'Tower of Hanoi':hanoi,'Battleship':ships,'Rhythm Tap':rhythm,'Lunar Lander':lander,'Golf Putt':golf,'Cannon Shot':cannon,'Trivia Time':trivia,'Flag Quiz':flags,'Keepy Uppy':keepy,'Timing Ring':ring,'Piano Tiles':piano,'Aim Trainer':aim,'Asteroid Defense':asteroids,'Treasure Hunt':treasure,'Pac Chase':pac,'Reflex Duel':duel,'Number Sort':nsort,'Golden Rush':eventGame};
+// 65. Reversi vs CPU (premium)
+function reversi(r){const st=info(r),g=document.createElement('div');g.style.cssText='display:grid;grid-template-columns:repeat(8,1fr);gap:2px';r.append(g);const N=8,D=[[1,0],[-1,0],[0,1],[0,-1],[1,1],[1,-1],[-1,1],[-1,-1]];
+let b=Array(64).fill(0),end=false;b[27]=b[36]=2;b[28]=b[35]=1;
+const flips=(i,p)=>{if(b[i])return[];const x=i%N,y=i/N|0,out=[];for(const[dx,dy]of D){const t=[];let X=x+dx,Y=y+dy;while(X>=0&&X<N&&Y>=0&&Y<N&&b[Y*N+X]==3-p){t.push(Y*N+X);X+=dx;Y+=dy}if(t.length&&X>=0&&X<N&&Y>=0&&Y<N&&b[Y*N+X]==p)out.push(...t)}return out};
+const moves=p=>b.map((_,i)=>flips(i,p).length?i:-1).filter(i=>i>=0),play=(i,p)=>{flips(i,p).forEach(k=>b[k]=p);b[i]=p},cnt=p=>b.filter(v=>v==p).length;
+const draw=()=>{g.innerHTML='';const mv=moves(1);b.forEach((v,i)=>{const t=document.createElement('button');t.type='button';t.className='tile';t.style.cssText='font-size:1.3rem;padding:0;background:#2a7a3b;border-color:#1b5a2a';t.textContent=v==1?'⚫':v==2?'⚪':(mv.includes(i)&&!end?'·':'');t.onclick=()=>click(i);g.append(t)});st.textContent='You ⚫ '+cnt(1)+'   CPU ⚪ '+cnt(2)};
+const cpu=()=>{const m=moves(2);if(!m.length)return false;const cr=i=>[0,7,56,63].includes(i)?1:0;m.sort((a,c)=>(cr(c)-cr(a))||(flips(c,2).length-flips(a,2).length));play(m[dif<1?m.length-1:0],2);return true};
+const fin=()=>{if(moves(1).length||moves(2).length)return false;end=true;const a=cnt(1),c=cnt(2);over(a>c?'You win '+a+' to '+c+'! 🎉':a==c?'Draw '+a+' to '+c:'CPU wins '+c+' to '+a,a>c?100+a*2:a*2);return true};
+function click(i){if(end||!moves(1).includes(i))return;play(i,1);snd('click');cpu();while(!moves(1).length&&cpu());draw();fin()}
+if(!moves(1).length)cpu();draw()}
+
+// 66. Matchsticks (Nim)
+function nim(r){const st=info(r),row=document.createElement('div'),bar=document.createElement('div');row.style.cssText='font-size:1.6rem;text-align:center;margin:12px;line-height:1.6;word-break:break-all';bar.className='shop';r.append(row,bar);let n=22,end=false;
+const draw=()=>{row.textContent='🥢'.repeat(n);st.textContent='Take 1 to 3 sticks. Whoever takes the LAST stick wins! Left: '+n};
+const cp=()=>{const k=n%4,pick=Math.random()<(dif<1?.4:dif>1?1:.75)?(k||1):1+(Math.random()*3|0),t=Math.min(n,pick);n-=t;toast('CPU takes '+t)};
+[1,2,3].forEach(k=>{const b=document.createElement('button');b.type='button';b.className='btn';b.textContent='Take '+k;b.onclick=()=>{if(end||k>n)return;n-=k;snd('click');if(!n){end=true;draw();bar.remove();return over('You took the last stick! 🎉',150)}cp();draw();if(!n){end=true;bar.remove();over('CPU took the last stick',20)}};bar.append(b)});draw()}
+
+// 67. Memory Path
+function mpath(r){const st=info(r),g=document.createElement('div');g.style.cssText='display:grid;grid-template-columns:repeat(4,1fr);gap:6px';r.append(g);let seq=[],i=0,lk=true,tm=[];cleanups.push(()=>tm.forEach(clearTimeout));
+const lit=(k,ms)=>{B[k].style.background='var(--accent)';tone(300+k*30,ms/1000,'sine',(ST().vol??70)/100*.15);tm.push(setTimeout(()=>B[k].style.background='',ms))};
+const B=[...Array(16)].map((_,k)=>{const b=document.createElement('button');b.type='button';b.className='tile';b.onclick=()=>{if(lk)return;lit(k,150);if(k!=seq[i]){lk=true;return over('Wrong! You reached round '+seq.length,(seq.length-1)*18)}if(++i==seq.length){lk=true;tm.push(setTimeout(nx,700))}};g.append(b);return b});
+function nx(){seq.push(Math.random()*16|0);i=0;st.textContent='Round '+seq.length+' · watch…';const sp=520/dif;seq.forEach((k,n)=>tm.push(setTimeout(()=>lit(k,300),n*sp+300)));tm.push(setTimeout(()=>{lk=false;st.textContent='Round '+seq.length+' · your turn!'},seq.length*sp+300))}nx()}
+
+// 68. Typing Rain (premium)
+function train(r){const c=cv(r),x=c.getContext('2d'),st=info(r),inp=document.createElement('input');inp.className='inp';inp.placeholder='Type the falling words…';r.append(inp);
+const W=['coin','star','game','play','jump','fast','gold','gem','wolf','moon','king','lava','wind','fire','rock','snow','tiger','zebra','cloud','candy','ghost','magic','power','swift','brave'];let ws=[],sc=0,lv=5,f=0,s=0;
+inp.oninput=()=>{const v=inp.value.trim().toLowerCase(),i=ws.findIndex(q=>q.w==v);if(i>=0){ws.splice(i,1);sc+=10+v.length;inp.value='';snd('coin')}};
+const stop=raf(d=>{f+=d;s+=d/60;if(f>Math.max(35,90-s*1.2)){f=0;const w=W[Math.random()*W.length|0];ws.push({w,x:10+Math.random()*(330-w.length*11),y:-10,v:.6+Math.random()*.5+s/50})}
+ws.forEach(q=>{q.y+=q.v*d;if(q.y>296){q.d=1;lv--;snd('lose')}});ws=ws.filter(q=>!q.d);x.clearRect(0,0,360,300);x.font='bold 18px monospace';x.fillStyle='#3ddbd9';ws.forEach(q=>x.fillText(q.w,q.x,q.y));
+st.textContent='❤️'.repeat(Math.max(lv,0))+' Score '+sc;if(lv<=0){stop();inp.remove();over('Game over! Score: '+sc,sc)}});inp.focus()}
+
+// 69. Copter Flight
+function copter(r){const c=cv(r),x=c.getContext('2d'),st=info(r);let y=150,v=0,up=false,ob=[],f=0,s=0;
+on(c,'pointerdown',()=>up=true);on(document,'pointerup',()=>up=false);on(document,'keydown',e=>{if(e.key==' '||e.key=='ArrowUp')up=true});on(document,'keyup',e=>{if(e.key==' '||e.key=='ArrowUp')up=false});
+const stop=raf(d=>{s+=d/6;f+=d;v+=(up?-.32:.26)*d;v=Math.max(-5,Math.min(5,v));y+=v*d;if(f>Math.max(40,85-s/6)){f=0;const g=Math.max(95,140-s/5);ob.push({x:370,t:20+Math.random()*(260-g),g})}
+ob.forEach(o=>o.x-=(3+s/70)*d);ob=ob.filter(o=>o.x>-40);let hit=y<6||y>292;ob.forEach(o=>{if(40>o.x-12&&40<o.x+36&&(y-10<o.t||y+10>o.t+o.g))hit=true});
+x.clearRect(0,0,360,300);x.fillStyle='#2fbf71';ob.forEach(o=>{x.fillRect(o.x,0,30,o.t);x.fillRect(o.x,o.t+o.g,30,300)});x.font='26px serif';x.fillText('🚁',28,y+10);st.textContent='Hold to fly, release to fall! Distance: '+(s|0);if(hit){stop();over('Crashed! Distance: '+(s|0),s)}})}
+
+// 70. Lane Runner (gems)
+function runner(r){const c=cv(r),x=c.getContext('2d'),st=info(r);let ln=1,jp=0,ob=[],f=0,s=0,lv=3,co=0,inv=0;
+const go=d=>ln=Math.max(0,Math.min(2,ln+d)),jump=()=>{if(jp<=0){jp=34;snd('jump')}};
+on(document,'keydown',e=>{if(e.key=='ArrowLeft')go(-1);if(e.key=='ArrowRight')go(1);if(e.key=='ArrowUp'||e.key==' ')jump()});
+let sx=0,sy=0;on(c,'pointerdown',e=>{sx=e.clientX;sy=e.clientY});on(c,'pointerup',e=>{const a=e.clientX-sx,b=e.clientY-sy;if(Math.max(Math.abs(a),Math.abs(b))<15)jump();else if(Math.abs(a)>Math.abs(b))go(Math.sign(a));else if(b<0)jump()});
+const stop=raf(d=>{s+=d/6;f+=d;jp-=d;inv-=d;const sp=3+s/50;if(f>Math.max(24,52-s/12)){f=0;const q=Math.random();ob.push({l:Math.random()*3|0,y:-30,t:q<.25?'🪙':q<.6?'🚧':'🚆'})}
+ob.forEach(o=>{o.y+=sp*d;if(!o.d&&o.l==ln&&Math.abs(o.y-250)<26){if(o.t=='🪙'){o.d=1;co++;snd('coin')}else if(o.t=='🚧'&&jp>0){}else if(inv<=0){o.d=1;lv--;inv=50;snd('lose')}}});ob=ob.filter(o=>!o.d&&o.y<320);
+x.clearRect(0,0,360,300);x.fillStyle='#8883';x.fillRect(119,0,2,300);x.fillRect(239,0,2,300);x.font='32px serif';ob.forEach(o=>x.fillText(o.t,o.l*120+44,o.y));if(inv<=0||(inv|0)%8<4)x.fillText('🏃',ln*120+44,270-(jp>0?Math.sin(jp/34*Math.PI)*60:0));
+const sc=(s|0)+co*20;st.textContent='Swipe to switch lanes, tap to jump 🚧 · '+'❤️'.repeat(Math.max(lv,0))+'  🪙 '+co+'  Score '+sc;if(lv<=0){stop();over('Game over! Score: '+sc,sc)}})}
+
+// 71. Counting Stars
+function counting(r){const st=info(r),box=document.createElement('div'),opt=document.createElement('div');box.style.cssText='font-size:2rem;text-align:center;min-height:150px;margin:10px;line-height:1.5';opt.className='shop';opt.style.flexWrap='wrap';r.append(box,opt);let rd=1,sc=0,lv=3,tm;cleanups.push(()=>clearTimeout(tm));
+const nx=()=>{const n=2+rd+(Math.random()*3|0),e=['⭐','🍎','🐟','🌸','🔷'][Math.random()*5|0];box.textContent=[...Array(n)].map(()=>e).join(' ');opt.innerHTML='';st.textContent='Round '+rd+' · '+'❤️'.repeat(lv)+' · count fast!';
+tm=setTimeout(()=>{box.textContent='❓';const o=new Set([n]);while(o.size<4)o.add(Math.max(1,n+(Math.random()*7|0)-3));
+[...o].sort(()=>Math.random()-.5).forEach(v=>{const b=document.createElement('button');b.type='button';b.className='chip';b.style.cssText='flex:1;padding:12px;font-size:1.2rem';b.textContent=v;
+b.onclick=()=>{if(v==n){sc+=10+rd*2;rd++;snd('coin');nx()}else{lv--;snd('lose');if(lv<=0){opt.innerHTML='';over('Game over! Score: '+sc,sc);return}nx()}};opt.append(b)})},Math.max(900,2400-rd*120))};nx()}
+
+// 72. Dice Poker
+function dpoker(r){const st=info(r),dv=document.createElement('div'),bt=document.createElement('div');dv.style.cssText='display:flex;gap:6px;justify-content:center;margin:12px';bt.className='shop';r.append(dv,bt);const F='⚀⚁⚂⚃⚄⚅';
+let d=[0,0,0,0,0],h=[0,0,0,0,0],rolls=0,hand=1,tot=0,busy=false;
+const draw=()=>{dv.innerHTML='';d.forEach((v,i)=>{const b=document.createElement('button');b.type='button';b.className='tile';b.style.cssText='width:56px;height:56px;aspect-ratio:auto;font-size:2.2rem;padding:0;border-color:'+(h[i]?'var(--accent)':'var(--line)');b.textContent=v?F[v-1]:'🎲';b.onclick=()=>{if(rolls&&rolls<3&&!busy){h[i]^=1;draw()}};dv.append(b)});st.textContent='Hand '+hand+' / 3 · Roll '+rolls+' / 3 · Score '+tot+(rolls&&rolls<3?' · tap dice to hold them':'')};
+const score=()=>{const c={};d.forEach(v=>c[v]=(c[v]||0)+1);const m=Object.values(c).sort((a,b)=>b-a),s=[...d].sort().join(''),str=s=='12345'||s=='23456';
+const p=m[0]==5?100:m[0]==4?60:str?70:m[0]==3&&m[1]==2?50:m[0]==3?30:m[0]==2&&m[1]==2?20:m[0]==2?10:0;tot+=p;toast(p?'+'+p+' points!':'No combo');busy=true;
+setTimeout(()=>{busy=false;if(hand>=3){bt.remove();over('Final score: '+tot,tot*2)}else{hand++;rolls=0;h=[0,0,0,0,0];d=[0,0,0,0,0];draw()}},1100)};
+const b=document.createElement('button');b.className='btn';b.type='button';b.textContent='Roll 🎲';b.onclick=()=>{if(rolls>=3||busy)return;d=d.map((v,i)=>h[i]?v:1+(Math.random()*6|0));rolls++;snd('click');draw();if(rolls==3)score()};bt.append(b);draw()}
+
+// 73. Sequence Fill
+function seqfill(r){const mk=()=>{const t=Math.random()*4|0,a=1+(Math.random()*9|0),k=2+(Math.random()*5|0);let s;
+if(t==0)s=[0,1,2,3,4].map(i=>a+k*i);else if(t==1)s=[0,1,2,3,4].map(i=>a*Math.pow(2,i));else if(t==2)s=[1,2,3,4,5].map(i=>i*i+a);else{s=[a,k];for(let i=2;i<5;i++)s.push(s[i-1]+s[i-2])}
+const ans=s[4],w=new Set();while(w.size<3){const v=ans+(Math.random()*13|0)-6;if(v!=ans&&v>0)w.add(v)}return['What comes next?  '+s.slice(0,4).join(', ')+', ?',String(ans),[...w].map(String)]};
+mcq(r,[...Array(10)].map(mk))}
+
+// 74. Emoji Speller
+function speller(r){const st=info(r),q=document.createElement('div'),inp=document.createElement('input');q.style.cssText='font-size:4rem;text-align:center;margin:10px';inp.className='inp';inp.placeholder='Type the word…';r.append(q,inp);
+const E=[['🍎','apple'],['🐱','cat'],['🐶','dog'],['🚗','car'],['🌞','sun'],['🌙','moon'],['⭐','star'],['🏠','house'],['🌳','tree'],['🍌','banana'],['🐟','fish'],['🎈','balloon'],['📚','book'],['⚽','ball'],['🚀','rocket'],['🍕','pizza'],['🌸','flower'],['🐘','elephant'],['🎸','guitar'],['🍦','icecream'],['🚲','bike'],['☂️','umbrella'],['🔑','key'],['⌚','watch'],['🍇','grapes']];let cur,sc=0;
+const nx=()=>{cur=E[Math.random()*E.length|0];q.textContent=cur[0];inp.value=''};inp.oninput=()=>{if(inp.value.trim().toLowerCase()==cur[1]){sc+=10;snd('coin');nx()}};
+clock(st,45,()=>'Type what you see! Score '+sc,()=>{q.remove();inp.remove();over('Time! Score: '+sc,sc)});nx();inp.focus()}
+
+const G={'Space Raiders':space,'Brain Flip':brain,'Turbo Rush':turbo,'Castle Defense':castle,'Word Quest':word,'Ninja Jump':ninja,'Snake Quest':snake,'Brick Smash':bricks,'2048':g2048,'Sky Hopper':hop,'Tic Tac Toe':ttt,'Whack-a-Mole':mole,'Simon Says':simon,'Minesweeper':mines,'Reaction Test':react,'Math Rush':mathr,'Pong':pong,'Connect Four':c4,'Stack Tower':stack,'Fruit Catcher':fruit,'Hangman':hang,'Lights Out':lights,'Typing Speed':typing,'Tetris Blocks':tetris,'Rock Paper Scissors':rps,'Number Guess':guess,'Cookie Clicker':clicker,'Maze Runner':maze,'Slide Puzzle':slide,'Bubble Pop':bubbles,'Word Guess':wordle,'Odd One Out':odd,'Shade Spotter':shade,'Tap Speed':tapspd,'Memory Numbers':memnum,'Archery':archery,'Space Invaders':invaders,'Frog Crossing':frog,'Sky Climber':climber,'Mini Sudoku':sudoku,'Candy Swap':match3,'Mastermind':mastermind,'Color Flood':flood,'Tower of Hanoi':hanoi,'Battleship':ships,'Rhythm Tap':rhythm,'Lunar Lander':lander,'Golf Putt':golf,'Cannon Shot':cannon,'Trivia Time':trivia,'Flag Quiz':flags,'Keepy Uppy':keepy,'Timing Ring':ring,'Piano Tiles':piano,'Aim Trainer':aim,'Asteroid Defense':asteroids,'Treasure Hunt':treasure,'Pac Chase':pac,'Reflex Duel':duel,'Number Sort':nsort,'Reversi':reversi,'Matchsticks':nim,'Memory Path':mpath,'Typing Rain':train,'Copter Flight':copter,'Lane Runner':runner,'Counting Stars':counting,'Dice Poker':dpoker,'Sequence Fill':seqfill,'Emoji Speller':speller,'Golden Rush':eventGame};
 
 const getW=()=>{try{const g=localStorage.getItem('ag-coins');return g===null?60:+g}catch(e){return 60}};
 const addW=n=>{try{localStorage.setItem('ag-coins',getW()+n)}catch(e){}if(n>0){const s=ST(),t=s.stats||{p:0,e:0,x:0,g:{}};t.e+=n;SV({stats:t});const dd=dayS();dd.e+=n;SV({day:dd});const ww=wkS();ww.e+=n;SV({wk:ww});snd('coin')}refreshW()};
@@ -972,8 +1101,13 @@ const SH=[{id:'a1',t:'acc',n:'Ocean blue',v:'#3a86ff',p:150},{id:'a2',t:'acc',n:
 {id:'b9',t:'b',n:'Rainbow badge',v:'🌈',p:25,cur:'g'},{id:'b10',t:'b',n:'Galaxy badge',v:'🌌',p:30,cur:'g'},{id:'b11',t:'b',n:'Trophy badge',v:'🏆',p:35,cur:'g'},
 {id:'t5',t:'t',n:'Title: Mythic',v:'Mythic',p:40,cur:'g'},{id:'t6',t:'t',n:'Title: Gem Lord',v:'Gem Lord',p:60,cur:'g'},{id:'t7',t:'t',n:'Title: Immortal',v:'Immortal',p:100,cur:'g'}];
 const SK=[{id:'neon',n:'Neon Arcade',d:'The classic purple look',p:0},{id:'terminal',n:'Retro Terminal',d:'Green screen hacker vibes with a top menu',p:40},{id:'candy',n:'Candy Pop',d:'Pastel and bubbly with a floating dock',p:40},{id:'pixel',n:'Pixel Quest',d:'8-bit blocks and a menu on the right',p:60},
-{id:'aurora',n:'Glass Aurora',d:'Frosted glass over moving colors',p:80},{id:'comic',n:'Comic Book',d:'Bold outlines and halftone dots',p:80},{id:'royal',n:'Royal Gold',d:'Black and gold luxury',p:100},{id:'cyber',n:'Cyber Rail',d:'Neon pink and cyan with an icon rail',p:100}];
-const SKT={neon:['Adam <span>GAMES</span>','Free online arcade','Play. Earn. <em>Level up.</em>'],terminal:['&gt; adam<span>_games</span>▌','SYSTEM ONLINE // PLAYER READY','LOAD GAME. <em>EARN COINS.</em>'],candy:['Adam <span>Games</span> 🍭','Sweet little arcade','Play, pop &amp; <em>win!</em>'],pixel:['ADAM<span>GAMES</span>','PRESS START','INSERT <em>COIN</em>'],aurora:['Adam<span>·</span>Games','Glow arcade','Play in the <em>light</em>'],comic:['ADAM <span>GAMES!</span>','BAM! POW! WOW!','LEVEL UP <em>NOW!</em>'],royal:['Adam <span>Games</span>','The Royal Arcade','Play like <em>royalty</em>'],cyber:['ADAM<span>//</span>GAMES','NEURAL LINK ACTIVE','JACK IN. <em>LEVEL UP.</em>']};
+{id:'aurora',n:'Glass Aurora',d:'Frosted glass over moving colors',p:80},{id:'comic',n:'Comic Book',d:'Bold outlines and halftone dots',p:80},{id:'royal',n:'Royal Gold',d:'Black and gold luxury',p:100},{id:'cyber',n:'Cyber Rail',d:'Neon pink and cyan with an icon rail',p:100},
+{id:'sunset',n:'Sunset Drive',d:'Warm orange and pink glow',p:60},{id:'ocean',n:'Deep Ocean',d:'Calm blues with a top menu',p:60},{id:'forest',n:'Forest Camp',d:'Earthy greens and chunky cards',p:60},{id:'vapor',n:'Vaporwave',d:'Retro pink and cyan with a floating dock',p:80},{id:'paper',n:'Daily Paper',d:'A newspaper with a top menu and list cards',p:80},
+{id:'blueprint',n:'Blueprint',d:'White lines on blue grid paper',p:80},{id:'lava',n:'Lava Core',d:'Dark with glowing orange',p:100},{id:'midnight',n:'Midnight Minimal',d:'Ultra clean dark with an icon rail',p:100},{id:'toybox',n:'Toy Box',d:'Primary colors and thick outlines',p:120},{id:'ice',n:'Ice Palace',d:'Frosty light blue glass',p:120}];
+const SKC={neon:['#f3f1ff','#7c5cff'],terminal:['#030a04','#37ff5a'],candy:['#fff0f7','#ff5fa8'],pixel:['#1a1c2c','#ffcd75'],aurora:['#1b1464','#8affc1'],comic:['#fff3b0','#ff3b30'],royal:['#0b0b0f','#d4af37'],cyber:['#09001a','#ff2bd6'],sunset:['#7b2d5b','#ff7a45'],ocean:['#03233a','#35d0ff'],forest:['#16231a','#8fd14f'],vapor:['#3b1070','#ff71ce'],paper:['#f1ead8','#9b1c1c'],blueprint:['#0b3d91','#ffd400'],lava:['#0e0504','#ff5a1f'],midnight:['#0a0b10','#7c8cff'],toybox:['#fff7e0','#ff4d4d'],ice:['#e8f7ff','#1fa8e0']};
+const SKT={neon:['Adam <span>GAMES</span>','Free online arcade','Play. Earn. <em>Level up.</em>'],terminal:['&gt; adam<span>_games</span>▌','SYSTEM ONLINE // PLAYER READY','LOAD GAME. <em>EARN COINS.</em>'],candy:['Adam <span>Games</span> 🍭','Sweet little arcade','Play, pop &amp; <em>win!</em>'],pixel:['ADAM<span>GAMES</span>','PRESS START','INSERT <em>COIN</em>'],aurora:['Adam<span>·</span>Games','Glow arcade','Play in the <em>light</em>'],comic:['ADAM <span>GAMES!</span>','BAM! POW! WOW!','LEVEL UP <em>NOW!</em>'],royal:['Adam <span>Games</span>','The Royal Arcade','Play like <em>royalty</em>'],cyber:['ADAM<span>//</span>GAMES','NEURAL LINK ACTIVE','JACK IN. <em>LEVEL UP.</em>'],
+sunset:['Adam <span>Games</span> ☀️','Golden hour arcade','Chase the <em>sunset</em>'],ocean:['Adam<span>~</span>Games','Dive in','Play in the <em>deep</em>'],forest:['Adam <span>Games</span> 🌲','Campfire arcade','Level up in the <em>woods</em>'],vapor:['ＡＤＡＭ<span>ＧＡＭＥＳ</span>','ａｅｓｔｈｅｔｉｃ ａｒｃａｄｅ','ＰＬＡＹ <em>ＮＯＷ</em>'],paper:['THE ADAM <span>GAMES</span> TIMES','Extra! Extra!','BREAKING: Player <em>Wins Big</em>'],
+blueprint:['ADAM_GAMES.dwg','PROJECT: FUN // REV 4','Engineered to <em>play</em>'],lava:['ADAM <span>GAMES</span> 🔥','Forged in fire','Burn the <em>leaderboard</em>'],midnight:['adam<span>.</span>games','Quiet arcade','Play. <em>Focus.</em>'],toybox:['Adam <span>Games</span> 🧸','Playtime!','Let\'s <em>play!</em>'],ice:['Adam <span>Games</span> ❄️','Cool arcade','Stay <em>cool</em>, play on']};
 function applyS(){const s=ST(),r=document.documentElement,k=SKT[s.skin]?s.skin:'neon';if(s.acc)r.style.setProperty('--accent',s.acc);else r.style.removeProperty('--accent');
 if(s.th)r.dataset.theme=s.th;else delete r.dataset.theme;r.dataset.skin=k;$('logo').innerHTML=SKT[k][0];$('eb').textContent=SKT[k][1];$('h1').innerHTML=SKT[k][2]}
 
@@ -1002,7 +1136,7 @@ pb.insertAdjacentHTML('beforeend','<h3 style="margin:14px 0 0">Boosts</h3>');
 pb.insertAdjacentHTML('beforeend','<h3 style="margin:14px 0 0">Gem exclusives</h3>');SH.filter(i=>i.cur=='g').forEach(item)}
 else{const cur=s.skin||'neon';SK.forEach(k=>{const ow=k.p==0||own.includes('k:'+k.id);const w=document.createElement('span');w.append(mk('Preview',()=>{document.documentElement.dataset.skin=k.id;$('logo').innerHTML=SKT[k.id][0];toast('Previewing '+k.n+' for 8 seconds');setTimeout(applyS,8000)}));w.append(' ');
 w.append(mk(cur==k.id?'Using ✓':ow?'Use':'Buy · '+k.p+' 💎',()=>{if(cur==k.id)return;if(!ow){if(getG()<k.p)return toast('Not enough gems');addG(-k.p);own.push('k:'+k.id);SV({own});snd('unlock')}SV({skin:k.id});applyS();shopUI()},cur==k.id));
-const r=document.createElement('div');r.className='row';r.innerHTML='<span><b>'+k.n+'</b><br><small style="color:var(--muted)">'+k.d+'</small></span>';r.append(w);pb.append(r)})}}
+const r=document.createElement('div');r.className='row';r.innerHTML='<span><i class="sw" style="background:linear-gradient(135deg,'+SKC[k.id][0]+' 50%,'+SKC[k.id][1]+' 50%);width:22px;height:22px;border:2px solid var(--line);margin-right:6px"></i><b>'+k.n+'</b><br><small style="color:var(--muted)">'+k.d+'</small></span>';r.append(w);pb.append(r)})}}
 
 
 // ===== Sound engine (Web Audio, no files needed) =====
@@ -1021,14 +1155,14 @@ const ACH=[['first','First Steps','Play your first game',(s,t)=>t.p>=1],['p10','
 ['var','Explorer','Play 10 different games',(s,t)=>Object.keys(t.g).length>=10],['score','High Scorer','Score 300+ in one game',(s,t,sc)=>sc>=300],['rich','Piggy Bank','Hold 500 coins',()=>getW()>=500],
 ['prem','VIP','Unlock a premium game',s=>(s.own||[]).some(z=>z.startsWith('g:'))],['shop','Shopper','Buy 3 shop items',s=>(s.own||[]).filter(z=>!z.startsWith('g:')).length>=3],
 ['lv5','Veteran','Reach level 5',(s,t)=>lvOf(t.x)>=5],['str3','Loyal Player','Get a 3-day daily streak',s=>(s.streak||0)>=3],['p100','Arcade Legend','Play 100 games',(s,t)=>t.p>=100],['earn','Coin Collector','Earn 1000 coins in total',(s,t)=>t.e>=1000],['prem3','Big Spender','Unlock 3 premium games',s=>(s.own||[]).filter(z=>z.startsWith('g:')).length>=3],['lv10','Elite','Reach level 10',(s,t)=>lvOf(t.x)>=10],['str7','Dedicated','Get a 7-day daily streak',s=>(s.streak||0)>=7],['mis','Mission Master','Claim 10 daily missions',s=>(s.mc||0)>=10]];
-function checkAch(sc){const s=ST(),t=s.stats||{p:0,e:0,x:0,g:{}},have=s.ach||[];ACH.forEach(a=>{if(!have.includes(a[0])&&a[3](s,t,sc)){have.push(a[0]);SV({ach:have});toast('🏆 '+a[1]+'  +25 💰');snd('unlock');addW(25)}})}
+function checkAch(sc){const s=ST(),t=s.stats||{p:0,e:0,x:0,g:{}},have=s.ach||[];ACH.forEach(a=>{if(!have.includes(a[0])&&a[3](s,t,sc)){have.push(a[0]);SV({ach:have});toast('🏆 '+a[1]+'  +25 💰');snd('unlock');confetti();addW(25)}})}
 function bump(sc){const s=ST(),t=s.stats||{p:0,e:0,x:0,g:{}},b4=lvOf(t.x);t.p++;t.x+=Math.round(10+Math.min(sc,500)/10);t.g[curName]=(t.g[curName]||0)+1;SV({stats:t});const dd=dayS();dd.p++;dd.b=Math.max(dd.b,sc);SV({day:dd});const ww=wkS();ww.p++;ww.b=Math.max(ww.b,sc);if(!ww.v.includes(curName))ww.v.push(curName);const td=today();if(!ww.dd.includes(td))ww.dd.push(td);SV({wk:ww});
-if(lvOf(t.x)>b4){toast('⬆️ Level up! Level '+lvOf(t.x)+'  +20 💰');snd('unlock');addW(20)}checkAch(sc);refreshW()}
+if(lvOf(t.x)>b4){toast('⬆️ Level up! Level '+lvOf(t.x)+'  +20 💰');snd('unlock');confetti();addW(20)}checkAch(sc);checkQT();refreshW()}
 function profUI(){const s=ST(),t=s.stats||{p:0,e:0,x:0,g:{}},L=lvOf(t.x),lo=50*(L-1)**2,hi=50*L*L,pc=Math.round((t.x-lo)/(hi-lo)*100),have=s.ach||[],pb=$('profv');
 pb.innerHTML='<div class="lvl"><span class="big">Lv '+L+'</span>'+(isAdmin()?'<span class="tag">🛡️ Admin</span> ':'')+(s.title?'<span class="tag">'+s.title+'</span>':'')+'<div class="xp"><i style="width:'+pc+'%"></i></div><small>'+t.x+' / '+hi+' XP</small></div>'+
 '<div class="stats"><div class="stat"><b>'+t.p+'</b>Games played</div><div class="stat"><b>'+t.e+'</b>Coins earned</div><div class="stat"><b>'+(s.streak||0)+'</b>Day streak</div></div>'+
 '<h3 style="margin:18px 0 4px">🏆 Achievements ('+have.length+'/'+ACH.length+')</h3>'+ACH.map(a=>'<div class="row"><span>'+a[1]+'<br><small style="color:var(--muted)">'+a[2]+'</small></span><span>'+(have.includes(a[0])?'✅':'🔒')+'</span></div>').join('')+
-'<h3 style="margin:18px 0 4px">📊 Your records</h3>'+(games.map(g=>{let b=0;try{b=+localStorage.getItem('ag-b-'+g.n)||0}catch(e){}return b?'<div class="row"><span>'+g.i+' '+g.n+'</span><b>'+Math.round(b)+'</b></div>':''}).join('')||'<p class="sub">Play some games to set records!</p>')}
+qtHtml(s)+'<h3 style="margin:18px 0 4px">📊 Your records</h3>'+(games.map(g=>{let b=0;try{b=+localStorage.getItem('ag-b-'+g.n)||0}catch(e){}return b?'<div class="row"><span>'+g.i+' '+g.n+'</span><b>'+Math.round(b)+'</b></div>':''}).join('')||'<p class="sub">Play some games to set records!</p>')}
 
 // ===== Save export / import =====
 // ===== (part C) save code: compressed =====
@@ -1046,10 +1180,10 @@ const imp=s=>{s=s.trim();const o=JSON.parse(s.startsWith('AG1.')?lzu(s):decodeUR
 function setUI(){const s=ST(),pb=$('setv');
 const tg=(k,t,def)=>{const on=s[k]??def;return '<div class="row"><span>'+t+'</span><button class="chip" data-t="'+k+'" aria-pressed="'+on+'" type="button">'+(on?'On':'Off')+'</button></div>'};
 pb.innerHTML='<label class="st">Player name</label><input id="nm" class="inp" maxlength="14" placeholder="Your name">'+tg('snd','🔊 Sound effects',true)+tg('mus','🎵 Background music',false)+
-'<div class="row"><span>🔉 Volume</span><input id="vol" type="range" min="0" max="100" style="width:50%"></div>'+tg('vib','📳 Vibration',true)+
+'<div class="row"><span>🔉 Volume</span><input id="vol" type="range" min="0" max="100" style="width:50%"></div>'+tg('vib','📳 Vibration',true)+tg('fx','✨ Visual effects',true)+
 '<label class="st">Theme</label><select id="th" class="inp"><option value="">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select>'+
 '<label class="st">Default difficulty</label><select id="dd" class="inp"><option value="0.8">Easy</option><option value="1">Normal</option><option value="1.3">Hard</option></select>'+
-'<h3 style="margin:16px 0 4px">🎨 Appearance</h3><div class="shop" style="flex-wrap:wrap"><button class="chip" id="r-t" type="button">Remove title</button><button class="chip" id="r-b" type="button">Remove badge</button><button class="chip" id="r-c" type="button">Default color</button></div><h3 style="margin:16px 0 4px">💾 Save data</h3><p class="sub" style="margin:0 0 6px">Copy your save code to move your progress to another device.</p><textarea id="sv" class="inp" rows="3" placeholder="Save code…"></textarea>'+
+'<button class="chip" data-go="log" type="button" style="margin:6px 0">📜 Update log</button><h3 style="margin:16px 0 4px">🎨 Appearance</h3><div class="shop" style="flex-wrap:wrap"><button class="chip" id="r-t" type="button">Remove title</button><button class="chip" id="r-b" type="button">Remove badge</button><button class="chip" id="r-c" type="button">Default color</button></div><h3 style="margin:16px 0 4px">💾 Save data</h3><p class="sub" style="margin:0 0 6px">Copy your save code to move your progress to another device.</p><textarea id="sv" class="inp" rows="3" placeholder="Save code…"></textarea>'+
 '<div class="shop"><button class="chip" id="ex" type="button">Export</button><button class="chip" id="im" type="button">Import</button></div><button class="chip" id="rs" type="button" style="margin:12px 0">Reset all saved data</button>';
 $('nm').value=s.name||'';$('th').value=s.th||'';$('dd').value=String(s.dif||1);$('vol').value=s.vol??70;
 pb.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const k=b.dataset.t,on=b.getAttribute('aria-pressed')!='true';SV({[k]:on});b.setAttribute('aria-pressed',on);b.textContent=on?'On':'Off';music();snd('click')});
@@ -1067,7 +1201,7 @@ if(PHONE){const p=document.createElement('p');p.className='st';p.textContent='�
 function adminUI(){const pb=$('setv'),d=document.createElement('div');d.id='adm';
 const row=(t,id,v,bt)=>'<div class="row"><span>'+t+'</span><span><input id="'+id+'" class="inp" '+v+' style="width:120px;margin:0"> <button class="chip" id="'+id+'b" type="button">'+bt+'</button></span></div>';
 const chips=[['ug','🔓 Unlock all games'],['lg','🔒 Re-lock games'],['si','🛍️ All shop items and skins'],['ac','🏆 All achievements'],['rd','🔁 Reset daily missions and bonus'],['rw','📅 Reset weekly quests'],['re','⚡ Reset event cooldown'],['bo','🚀 Double coins for 1 hour'],['sb','⏹️ Stop boost'],
-['c1','💰 +100,000 coins'],['g1','💎 +1,000 gems'],['fa','🛡️ Equip ADMIN title and badge'],['rt','🧹 Remove title, badge, color'],['ws','🗑️ Wipe stats and records']];
+['c1','💰 +100,000 coins'],['g1','💎 +1,000 gems'],['fa','🛡️ Equip ADMIN title and badge'],['qa','🎖️ Unlock all quest titles'],['rt','🧹 Remove title, badge, color'],['ws','🗑️ Wipe stats and records']];
 d.innerHTML='<h3 style="margin:16px 0 4px">🛡️ Admin panel</h3>'+row('Add coins','a-c','type="number" value="500"','Add')+row('Add gems','a-g','type="number" value="50"','Add')+row('Set level','a-l','type="number" min="1" value="10"','Set')+row('Custom title','a-t','maxlength="16" placeholder="Any title"','Set')+
 row('Home banner','a-n','maxlength="80" placeholder="Message for Home"','Set')+'<div class="row"><span>Game of the day</span><span><select id="a-d" class="inp" style="width:140px;margin:0"></select> <button class="chip" id="a-db" type="button">Set</button></span></div>'+
 '<div class="shop" style="flex-wrap:wrap;margin-bottom:12px">'+chips.map(c=>'<button class="chip" id="a-'+c[0]+'" type="button">'+c[1]+'</button>').join('')+'</div>';
@@ -1090,8 +1224,9 @@ $$('re').onclick=()=>{SV({ev:0});renderEv();T('Event is ready')};
 $$('bo').onclick=()=>{boost(36e5);refreshW();T('Double coins for 1 hour ⚡')};
 $$('c1').onclick=()=>{addW(1e5);T('+100,000 💰')};$$('g1').onclick=()=>{addG(1000);T('+1,000 💎')};
 $$('fa').onclick=()=>{const o=own();['t4','b8'].forEach(i=>{if(!o.includes(i))o.push(i)});SV({own:o,title:'ADMIN',badge:'🛡️'});applyS();refreshW();T('ADMIN title and badge equipped')};
+$$('qa').onclick=()=>{SV({qt:QT.map(q=>q[0])});T('All quest titles unlocked')};
 $$('rt').onclick=()=>{SV({title:'',badge:'',acc:''});applyS();refreshW();T('Cleaned up')};
-$$('ws').onclick=()=>{if(!confirm('Wipe stats, level and records?'))return;SV({stats:null,day:null,wk:null,ach:[]});KEYS().filter(k=>k.startsWith('ag-b-')).forEach(k=>localStorage.removeItem(k));refreshW();T('Stats wiped')}}
+$$('ws').onclick=()=>{if(!confirm('Wipe stats, level and records?'))return;SV({stats:null,day:null,wk:null,ach:[],qt:[],mc:0});KEYS().filter(k=>k.startsWith('ag-b-')).forEach(k=>localStorage.removeItem(k));refreshW();T('Stats wiped')}}
 
 // ===== Quests: daily + weekly =====
 function today(){return new Date().toISOString().slice(0,10)}
@@ -1104,26 +1239,49 @@ const WQ=[['wplay','Play 25 games',150,3,w=>w.p>=25,w=>Math.min(w.p,25)+' / 25']
 function qHtml(L,S,k){return L.map(m=>{const done=m[4](S),got=S.c.includes(m[0]);return'<div class="row"><span>'+m[1]+'<br><small style="color:var(--muted)">'+m[5](S)+' · reward '+m[2]+' 💰'+(m[3]?' + '+m[3]+' 💎':'')+'</small></span>'+(got?'<span>✅</span>':'<button class="chip" data-q="'+k+':'+m[0]+'" type="button"'+(done?'':' disabled style="opacity:.45"')+'>'+(done?'Claim':'In progress')+'</button>')+'</div>'}).join('')}
 function renderMis(){const a=$('mis'),b=$('wq');if(a)a.innerHTML=qHtml(MIS,dayS(),'d');if(b)b.innerHTML=qHtml(WQ,wkS(),'w')}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b||b.disabled)return;const[k,id]=b.dataset.q.split(':'),L=k=='d'?MIS:WQ,S=k=='d'?dayS():wkS(),m=L.find(z=>z[0]==id);if(!m||!m[4](S)||S.c.includes(id))return;
-S.c.push(id);SV({[k=='d'?'day':'wk']:S,mc:(ST().mc||0)+1});addW(m[2]);if(m[3])addG(m[3]);toast('Quest complete! +'+m[2]+' 💰'+(m[3]?' +'+m[3]+' 💎':''));checkAch(0);renderMis()});
+S.c.push(id);SV({[k=='d'?'day':'wk']:S,mc:(ST().mc||0)+1});addW(m[2]);if(m[3])addG(m[3]);toast('Quest complete! +'+m[2]+' 💰'+(m[3]?' +'+m[3]+' 💎':''));checkAch(0);checkQT();renderMis()});
 
+const VER='4.1';
+const QT=[['q5','Quest Rookie','Claim 5 quests',s=>(s.mc||0)>=5],['q15','Quest Hunter','Claim 15 quests',s=>(s.mc||0)>=15],['q40','Quest Master','Claim 40 quests',s=>(s.mc||0)>=40],['q100','Quest Legend','Claim 100 quests',s=>(s.mc||0)>=100],
+['dh','Daily Hero','Claim every daily mission in one day',s=>dayS().c.length>=MIS.length],['wc','Weekly Champion','Claim every weekly quest in one week',s=>wkS().c.length>=WQ.length],['ee','Event Hunter','Play the hourly event 5 times in one week',s=>wkS().ev>=5],['ex','Globetrotter','Play 15 different games in one week',s=>wkS().v.length>=15]];
+function checkQT(){const s=ST(),have=s.qt||[];QT.forEach(q=>{if(!have.includes(q[0])&&q[3](s)){have.push(q[0]);SV({qt:have});toast('🎖️ New title unlocked: '+q[1]);snd('unlock');confetti()}})}
+function qtHtml(s){const have=s.qt||[];return'<h3 style="margin:18px 0 4px">🎖️ Quest titles ('+have.length+'/'+QT.length+')</h3>'+QT.map(q=>{const ok=have.includes(q[0]),on=s.title==q[1];return'<div class="row"><span>'+q[1]+'<br><small style="color:var(--muted)">'+q[2]+'</small></span>'+(ok?'<button class="chip" data-tt="'+q[1]+'" type="button">'+(on?'Remove ✕':'Equip')+'</button>':'<span>🔒</span>')+'</div>'}).join('')}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-tt]');if(!b)return;const s=ST();SV({title:s.title==b.dataset.tt?'':b.dataset.tt});profUI();refreshW()});
+function confetti(){if(ST().fx===false)return;const c=document.createElement('canvas');c.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60';c.width=innerWidth;c.height=innerHeight;document.body.append(c);const x=c.getContext('2d'),P=[...Array(90)].map(()=>({x:c.width/2,y:c.height*.4,vx:(Math.random()-.5)*14,vy:-Math.random()*13-3,s:5+Math.random()*6,c:'hsl('+Math.random()*360+',90%,60%)',r:Math.random()*6}));let t=0;
+const f=()=>{x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.vy+=.35;p.x+=p.vx;p.y+=p.vy;p.r+=.2;x.fillStyle=p.c;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);x.restore()});if(++t<110)requestAnimationFrame(f);else c.remove()};f()}
+function bestOf(n){try{const b=+localStorage.getItem('ag-b-'+n)||0;return b?'<small style="color:var(--accent2);font-weight:800">🏅 Best '+Math.round(b)+'</small>':''}catch(e){return''}}
+const LOG=[
+['4.1','Update Log, Quest Titles and more',['📜 This update log, plus a 🆕 note on Home whenever a new version arrives','🎖️ Quest titles: earn titles by completing daily and weekly quests, then equip them from your Profile','🎮 10 more games: Reversi, Matchsticks, Memory Path, Typing Rain, Copter Flight, Lane Runner, Counting Stars, Dice Poker, Sequence Fill and Emoji Speller','🎨 10 more skins, for 18 in total: Sunset Drive, Deep Ocean, Forest Camp, Vaporwave, Daily Paper, Blueprint, Lava Core, Midnight Minimal, Toy Box and Ice Palace','✨ Confetti for records, level ups, achievements and new titles (can be turned off in Settings)','🏅 Your best score now shows on every game card','📣 Invite friends button, a Simon Says that finally has sound, and smooth page transitions']],
+['4.0','The GEMS Update',['💎 Gems: 1 gem costs 10 coins, plus a 6% gem drop after games and rewards from quests','🏪 Gem Vault with double coin boosts, exclusive colors, badges and titles','🎨 8 skins that completely change how the site looks and feels, with live previews','⚡ Hourly event: Golden Rush, playable once every hour','📅 Weekly quests with coin and gem rewards','🎮 18 new games, some unlocked with coins and some with gems','💾 Much shorter save codes','🛡️ Cosmetic ADMIN title and badge for 100,000 coins each']],
+['3.2','Titles under control',['❌ Remove ✕ button for titles, badges and colors in the shop','🎨 Appearance buttons in Settings to remove your title, badge or color']],
+['3.1','12 more games and missions',['🎮 12 new games: Word Guess, Odd One Out, Shade Spotter, Tap Speed, Memory Numbers, Archery, Space Invaders, Frog Crossing, Sky Climber, Mini Sudoku, Candy Swap and Mastermind','📋 Daily missions and ⭐ Game of the Day with double coins','▶️ Continue playing row, sorting and 🆕 tags','🎖️ Titles in the shop and 16 achievements']],
+['3.0','The HUGE update',['🔊 Sound effects, music, volume and vibration, all with on and off switches','⬆️ Levels and XP, achievements and a Profile page','💾 Export and import your save code','🎁 Daily bonus streaks','🎮 6 new games: Rock Paper Scissors, Number Guess, Cookie Clicker, Maze Runner, Slide Puzzle and Bubble Pop','🛍️ More colors and badges in the shop']],
+['2.2','Premium games',['🔒 A small group of games must be unlocked with coins first','🧹 Removed the coin casino and a few odd games','🎮 6 new games: Stack Tower, Fruit Catcher, Hangman, Lights Out, Typing Speed and Tetris Blocks']],
+['2.0','A brand new interface',['🧭 New layout with a side menu on desktop and a bottom bar on phones','🏠 Home, Games, Shop and Settings pages','🎰 A virtual coin casino (removed again in 2.2)']],
+['1.3','Settings, shop and 10 games',['⚙️ Settings and a 🛍️ coin shop with colors and badges','🔍 Search, ♥ favorites and categories','🎮 10 new games including Tic Tac Toe, Minesweeper, Pong and Connect Four','📞 A spot for contact details in the footer']],
+['1.2','Castle Defense and difficulty',['🏰 Castle Defense now has 4 defenders you buy with coins, with upgrade and sell','🎚️ Easy, Normal and Hard difficulty','🏅 Best scores for every game','🎮 4 new games: Snake Quest, Brick Smash, 2048 and Sky Hopper']],
+['1.1','Every game playable',['▶️ All 8 games open and play for real','🔥 More complex versions with lives, levels and power-ups','💰 Coins earned from every score']],
+['1.0','Launch',['🎮 Adam GAMES goes live with the Star Catcher mini game and 8 game cards']]];
+function renderLog(){$('logv').innerHTML=LOG.map((e,i)=>'<div class="logc"><h3>'+(i==0?'<span class="tag">🆕 Latest</span>':'')+'<span class="tag">v'+e[0]+'</span> '+e[1]+'</h3><ul>'+e[2].map(t=>'<li>'+t+'</li>').join('')+'</ul></div>').join('')}
 // ===== Hourly event =====
 const evLeft=()=>Math.max(0,(ST().ev||0)+36e5-Date.now()),evFmt=ms=>{const s=Math.ceil(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 function renderEv(){const el=$('evt');if(!el||$('v-home').hidden)return;const l=evLeft(),k=l>0?'w':'r';if(el.dataset.k!=k||l>0){el.dataset.k=k;
 el.innerHTML='<span>⚡ <b>Hourly Event: Golden Rush</b><br><small style="color:var(--muted)">Catch coins, stars and gems. One try every hour!</small></span>'+(l>0?'<span class="pill">⏳ '+evFmt(l)+'</span>':'<button class="btn" data-n="Golden Rush" type="button">Play now</button>')}}
 
-const VIEWS=['home','games','shop','profile','me'];
-function go(v){render();VIEWS.forEach(x=>{$('v-'+x).hidden=x!=v});document.querySelectorAll('.nb').forEach(b=>b.setAttribute('aria-current',b.dataset.go==v?'page':'false'));if(v=='home'){renderMis();renderEv()}if(v=='shop')shopUI();if(v=='me')setUI();if(v=='profile')profUI();scrollTo(0,0)}
+const VIEWS=['home','games','shop','profile','log','me'];
+function go(v){render();VIEWS.forEach(x=>{$('v-'+x).hidden=x!=v});document.querySelectorAll('.nb').forEach(b=>b.setAttribute('aria-current',b.dataset.go==v?'page':'false'));if(v=='home'){renderMis();renderEv()}if(v=='shop')shopUI();if(v=='me')setUI();if(v=='profile')profUI();if(v=='log'){renderLog();SV({seen:VER});$('newb').hidden=true}scrollTo(0,0)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
 function unlock(n){const g=games.find(x=>x.n==n);if(!g||isOwned(n))return;
 if(g.g){if(getG()<g.g)return toast('You need '+g.g+' 💎. Buy gems in the shop!');addG(-g.g)}else{if(getW()<g.p)return toast('You need '+g.p+' 💰. Earn more coins first!');addW(-g.p)}
 const own=ownedL();own.push('g:'+n);SV({own});toast('Unlocked '+n+'! 🎉');snd('unlock');checkAch(0);render()}
 $('rand').onclick=()=>{const o=games.filter(g=>isOwned(g.n));openGame(o[Math.random()*o.length|0].n)};
+$('inv').onclick=()=>{const u=location.href;try{if(navigator.share)return navigator.share({title:'Adam GAMES',text:'Come play Adam GAMES!',url:u}).catch(()=>{});navigator.clipboard.writeText(u).then(()=>toast('Link copied! Send it to your friends'),()=>toast(u))}catch(e){toast(u)}};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-u]');if(b)unlock(b.dataset.u)});
 $('daily').onclick=()=>{let l=0;try{l=+localStorage.getItem('ag-daily')||0}catch(e){}const el=Date.now()-l;if(el<864e5)return toast('Next bonus in '+Math.ceil((864e5-el)/36e5)+'h');
 const n=el<1728e5&&l?(ST().streak||0)+1:1;SV({streak:n});try{localStorage.setItem('ag-daily',Date.now())}catch(e){}const b=50+10*Math.min(n-1,6);addW(b);toast('Daily bonus +'+b+' 💰 · '+n+' day streak 🔥'+(n%7==0?' · +3 💎':''));if(n%7==0)addG(3);checkAch(0)};
 
 document.addEventListener('click',e=>{if(e.target.closest('button,select'))snd('click')},true);document.addEventListener('pointerdown',()=>music(),{once:true});
-renderMis();renderEv();setInterval(renderEv,1000);
+$('newb').hidden=ST().seen==VER;renderMis();renderEv();setInterval(renderEv,1000);
 dif=ST().dif||1;$('df').value=String(dif);if(PHONE)$('contact').textContent=' · 📞 '+PHONE;applyS();refreshW();
 </script>
 </body>
