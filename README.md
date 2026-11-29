@@ -1,1 +1,1 @@
-adamgabidulin-tech.github.io
+https://adamgabidulin-tech.github.io/adam-games/
