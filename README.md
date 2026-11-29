@@ -1,1 +1,1 @@
-
+adamgabidulin-tech.github.io
